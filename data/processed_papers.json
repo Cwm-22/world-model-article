@@ -6450,7 +6450,7 @@
   },
   "2611.34597v1": {
     "title": "$μ$MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation",
-    "evaluated_at": "2026-11-28T11:42:10",
+    "evaluated_at": "2026-11-29T10:46:29",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6462,11 +6462,13 @@
     "comment": "（评估失败，已跳过）",
     "sources": [
       "arxiv"
-    ]
+    ],
+    "pushed_at": "2026-11-29T10:46:45",
+    "pushed_post": "2026-11-29_top3_推文.md"
   },
   "2611.34509v1": {
     "title": "Long-Horizon Planning with Latent World Models via Graph Anchors",
-    "evaluated_at": "2026-11-28T11:42:10",
+    "evaluated_at": "2026-11-29T10:46:29",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6478,11 +6480,13 @@
     "comment": "（评估失败，已跳过）",
     "sources": [
       "arxiv"
-    ]
+    ],
+    "pushed_at": "2026-11-29T10:46:45",
+    "pushed_post": "2026-11-29_top3_推文.md"
   },
   "2611.34435v1": {
     "title": "Most of the Way There: Turning a Strong Video Prior into an Action-Conditioned World Model",
-    "evaluated_at": "2026-11-28T11:42:10",
+    "evaluated_at": "2026-11-29T10:46:29",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6494,11 +6498,13 @@
     "comment": "（评估失败，已跳过）",
     "sources": [
       "arxiv"
-    ]
+    ],
+    "pushed_at": "2026-11-29T10:46:45",
+    "pushed_post": "2026-11-29_top3_推文.md"
   },
   "2611.34422v1": {
     "title": "Can Visual World Models See Force?",
-    "evaluated_at": "2026-11-28T11:42:10",
+    "evaluated_at": "2026-11-29T10:46:29",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6514,7 +6520,7 @@
   },
   "2611.34115v1": {
     "title": "A Simple Yet Effective Agent for Open-World Aerial Object Search",
-    "evaluated_at": "2026-11-28T11:42:10",
+    "evaluated_at": "2026-11-29T10:46:29",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6530,7 +6536,7 @@
   },
   "2611.34054v1": {
     "title": "CARE-WM: Same-Horizon Self-Conditioning with Constraint-Adaptive Regularization for Latent World Models",
-    "evaluated_at": "2026-11-28T11:42:10",
+    "evaluated_at": "2026-11-29T10:46:29",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6546,7 +6552,55 @@
   },
   "2611.33993v1": {
     "title": "Aegis-VLA: Reliability-Gated Action Refinement via a Trajectory World Model for Dynamic Object Manipulation",
-    "evaluated_at": "2026-11-28T11:42:11",
+    "evaluated_at": "2026-11-29T10:46:29",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
+  },
+  "2611.33939v1": {
+    "title": "CondUQ: Calibrated Conditional Uncertainty Quantification Using Distribution Matching",
+    "evaluated_at": "2026-11-29T10:46:29",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
+  },
+  "2611.33925v1": {
+    "title": "Beyond the Happy Path: Generalizing Robot World Models from Simulated Failures",
+    "evaluated_at": "2026-11-29T10:46:29",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
+  },
+  "2611.33917v1": {
+    "title": "Event-WAM: Learning to Act with Event-Derived Futures",
+    "evaluated_at": "2026-11-29T10:46:30",
     "score": 0,
     "scores": {
       "method_innovation": 0,
