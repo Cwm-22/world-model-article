@@ -6502,9 +6502,63 @@
     "pushed_at": "2026-11-29T10:46:45",
     "pushed_post": "2026-11-29_top3_推文.md"
   },
-  "2611.34422v1": {
-    "title": "Can Visual World Models See Force?",
-    "evaluated_at": "2026-11-29T10:46:29",
+  "2611.36088v1": {
+    "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+    "evaluated_at": "2026-11-30T11:07:18",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-11-30T11:07:19",
+    "pushed_post": "2026-11-30_top3_推文.md"
+  },
+  "2611.35768v1": {
+    "title": "Fine-MFA: Towards Fine-grained Failure Attribution for Multimodal Agents",
+    "evaluated_at": "2026-11-30T11:07:18",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-11-30T11:07:19",
+    "pushed_post": "2026-11-30_top3_推文.md"
+  },
+  "2611.35702v1": {
+    "title": "From Watching to Playing: Auto-Playing Video Games with a Self-Constructed Code World Model",
+    "evaluated_at": "2026-11-30T11:07:18",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-11-30T11:07:19",
+    "pushed_post": "2026-11-30_top3_推文.md"
+  },
+  "2611.35682v1": {
+    "title": "CrashDojo: Accident-Grounded World Models as Closed-Loop Safety Examiners for Autonomous Driving Planners",
+    "evaluated_at": "2026-11-30T11:07:18",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6518,9 +6572,9 @@
       "arxiv"
     ]
   },
-  "2611.34115v1": {
-    "title": "A Simple Yet Effective Agent for Open-World Aerial Object Search",
-    "evaluated_at": "2026-11-29T10:46:29",
+  "2611.35609v1": {
+    "title": "SeGo-WAM: Does Action Need Appearance? Semantics and Geometry Suffice",
+    "evaluated_at": "2026-11-30T11:07:18",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6534,9 +6588,9 @@
       "arxiv"
     ]
   },
-  "2611.34054v1": {
-    "title": "CARE-WM: Same-Horizon Self-Conditioning with Constraint-Adaptive Regularization for Latent World Models",
-    "evaluated_at": "2026-11-29T10:46:29",
+  "2611.35605v1": {
+    "title": "What Transfers in Robot Learning? Taxonomy and Evidence from Domain Randomization to VLA Models",
+    "evaluated_at": "2026-11-30T11:07:18",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6550,9 +6604,9 @@
       "arxiv"
     ]
   },
-  "2611.33993v1": {
-    "title": "Aegis-VLA: Reliability-Gated Action Refinement via a Trajectory World Model for Dynamic Object Manipulation",
-    "evaluated_at": "2026-11-29T10:46:29",
+  "2611.35487v1": {
+    "title": "APLaW-V2X: Asynchronous Persistent Latent Worlds for Cooperative Generative Planning",
+    "evaluated_at": "2026-11-30T11:07:18",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6566,9 +6620,9 @@
       "arxiv"
     ]
   },
-  "2611.33939v1": {
-    "title": "CondUQ: Calibrated Conditional Uncertainty Quantification Using Distribution Matching",
-    "evaluated_at": "2026-11-29T10:46:29",
+  "2611.35484v1": {
+    "title": "Gap2Co: Learning Residual Collaboration Demand for Temporal 3D Semantic Occupancy Prediction",
+    "evaluated_at": "2026-11-30T11:07:18",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6582,9 +6636,9 @@
       "arxiv"
     ]
   },
-  "2611.33925v1": {
-    "title": "Beyond the Happy Path: Generalizing Robot World Models from Simulated Failures",
-    "evaluated_at": "2026-11-29T10:46:29",
+  "2611.35421v1": {
+    "title": "Explaining Deep EEG Emotion Classifiers with Central Counterfactuals",
+    "evaluated_at": "2026-11-30T11:07:18",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6598,9 +6652,9 @@
       "arxiv"
     ]
   },
-  "2611.33917v1": {
-    "title": "Event-WAM: Learning to Act with Event-Derived Futures",
-    "evaluated_at": "2026-11-29T10:46:30",
+  "2611.35375v1": {
+    "title": "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
+    "evaluated_at": "2026-11-30T11:07:19",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6610,8 +6664,10 @@
       "resource_completeness": 0
     },
     "comment": "（评估失败，已跳过）",
+    "venue": "HuggingFace Daily",
     "sources": [
-      "arxiv"
+      "arxiv",
+      "hf_daily"
     ]
   }
 }
