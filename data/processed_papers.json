@@ -6556,9 +6556,63 @@
     "pushed_at": "2026-11-30T11:07:19",
     "pushed_post": "2026-11-30_top3_推文.md"
   },
-  "2611.35682v1": {
-    "title": "CrashDojo: Accident-Grounded World Models as Closed-Loop Safety Examiners for Autonomous Driving Planners",
-    "evaluated_at": "2026-11-30T11:07:18",
+  "2611.41903v1": {
+    "title": "LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control",
+    "evaluated_at": "2026-12-01T18:21:54",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-01T18:21:59",
+    "pushed_post": "2026-12-01_top3_推文.md"
+  },
+  "2611.41827v1": {
+    "title": "Reciprocal World Models: Mutual Refinement of Planning and Imagination",
+    "evaluated_at": "2026-12-01T18:21:54",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-01T18:21:59",
+    "pushed_post": "2026-12-01_top3_推文.md"
+  },
+  "2611.41797v1": {
+    "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
+    "evaluated_at": "2026-12-01T18:21:54",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-01T18:21:59",
+    "pushed_post": "2026-12-01_top3_推文.md"
+  },
+  "2611.41771v1": {
+    "title": "Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model",
+    "evaluated_at": "2026-12-01T18:21:54",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6572,9 +6626,9 @@
       "arxiv"
     ]
   },
-  "2611.35609v1": {
-    "title": "SeGo-WAM: Does Action Need Appearance? Semantics and Geometry Suffice",
-    "evaluated_at": "2026-11-30T11:07:18",
+  "2611.41757v1": {
+    "title": "WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation",
+    "evaluated_at": "2026-12-01T18:21:54",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6588,9 +6642,9 @@
       "arxiv"
     ]
   },
-  "2611.35605v1": {
-    "title": "What Transfers in Robot Learning? Taxonomy and Evidence from Domain Randomization to VLA Models",
-    "evaluated_at": "2026-11-30T11:07:18",
+  "2611.41729v1": {
+    "title": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering",
+    "evaluated_at": "2026-12-01T18:21:54",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6604,9 +6658,9 @@
       "arxiv"
     ]
   },
-  "2611.35487v1": {
-    "title": "APLaW-V2X: Asynchronous Persistent Latent Worlds for Cooperative Generative Planning",
-    "evaluated_at": "2026-11-30T11:07:18",
+  "2611.41697v1": {
+    "title": "WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception",
+    "evaluated_at": "2026-12-01T18:21:54",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6620,9 +6674,9 @@
       "arxiv"
     ]
   },
-  "2611.35484v1": {
-    "title": "Gap2Co: Learning Residual Collaboration Demand for Temporal 3D Semantic Occupancy Prediction",
-    "evaluated_at": "2026-11-30T11:07:18",
+  "2611.41672v1": {
+    "title": "RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience",
+    "evaluated_at": "2026-12-01T18:21:54",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6636,9 +6690,9 @@
       "arxiv"
     ]
   },
-  "2611.35421v1": {
-    "title": "Explaining Deep EEG Emotion Classifiers with Central Counterfactuals",
-    "evaluated_at": "2026-11-30T11:07:18",
+  "2611.41643v1": {
+    "title": "HoloMotion-2 Technical Report",
+    "evaluated_at": "2026-12-01T18:21:54",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6652,9 +6706,9 @@
       "arxiv"
     ]
   },
-  "2611.35375v1": {
-    "title": "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
-    "evaluated_at": "2026-11-30T11:07:19",
+  "2611.41627v1": {
+    "title": "Ninety-Six Percent Correct: What an Evaluator's Agreement with Reality Guarantees About Decision Regret",
+    "evaluated_at": "2026-12-01T18:21:56",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6664,10 +6718,8 @@
       "resource_completeness": 0
     },
     "comment": "（评估失败，已跳过）",
-    "venue": "HuggingFace Daily",
     "sources": [
-      "arxiv",
-      "hf_daily"
+      "arxiv"
     ]
   }
 }
