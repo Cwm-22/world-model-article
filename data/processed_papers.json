@@ -6663,5 +6663,171 @@
     ],
     "pushed_at": "2026-12-03T01:13:31",
     "pushed_post": "2026-12-03_top3_推文.md"
+  },
+  "2612.06199v1": {
+    "title": "Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients",
+    "evaluated_at": "2026-12-04T18:54:33",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-04T18:54:35",
+    "pushed_post": "2026-12-04_top3_推文.md"
+  },
+  "2612.06185v1": {
+    "title": "WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning",
+    "evaluated_at": "2026-12-04T18:54:33",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-04T18:54:35",
+    "pushed_post": "2026-12-04_top3_推文.md"
+  },
+  "2612.06159v1": {
+    "title": "RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model",
+    "evaluated_at": "2026-12-04T18:54:33",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-04T18:54:35",
+    "pushed_post": "2026-12-04_top3_推文.md"
+  },
+  "2612.06157v1": {
+    "title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
+    "evaluated_at": "2026-12-04T18:54:33",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
+  },
+  "2612.06153v1": {
+    "title": "Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models",
+    "evaluated_at": "2026-12-04T18:54:33",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
+  },
+  "2612.06101v1": {
+    "title": "Decodable, Not Transferable: Latent Actions Across Worlds",
+    "evaluated_at": "2026-12-04T18:54:33",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
+  },
+  "2612.06076v1": {
+    "title": "Exploration through Splicing",
+    "evaluated_at": "2026-12-04T18:54:33",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
+  },
+  "2612.06044v1": {
+    "title": "SeeingTouch: Grounding Touch in Vision for Contact-Rich Manipulation",
+    "evaluated_at": "2026-12-04T18:54:33",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
+  },
+  "2612.05956v1": {
+    "title": "The Camera Changes the Image, Not the Physics: Learning Robot Policies from View-Independent Consequences",
+    "evaluated_at": "2026-12-04T18:54:33",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
+  },
+  "2612.05803v1": {
+    "title": "Cosmos as a Few-Shot Robot Learner",
+    "evaluated_at": "2026-12-04T18:54:34",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
   }
 }
