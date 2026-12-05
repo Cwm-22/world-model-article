@@ -6718,9 +6718,9 @@
     "pushed_at": "2026-12-04T18:54:35",
     "pushed_post": "2026-12-04_top3_推文.md"
   },
-  "2612.06157v1": {
-    "title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
-    "evaluated_at": "2026-12-04T18:54:33",
+  "2612.06312v1": {
+    "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+    "evaluated_at": "2026-12-05T11:18:45",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6732,11 +6732,31 @@
     "comment": "（评估失败，已跳过）",
     "sources": [
       "arxiv"
-    ]
+    ],
+    "pushed_at": "2026-12-05T11:18:49",
+    "pushed_post": "2026-12-05_top3_推文.md"
+  },
+  "2612.06157v1": {
+    "title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
+    "evaluated_at": "2026-12-05T11:18:45",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-05T11:18:49",
+    "pushed_post": "2026-12-05_top3_推文.md"
   },
   "2612.06153v1": {
     "title": "Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models",
-    "evaluated_at": "2026-12-04T18:54:33",
+    "evaluated_at": "2026-12-05T11:18:45",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6748,11 +6768,13 @@
     "comment": "（评估失败，已跳过）",
     "sources": [
       "arxiv"
-    ]
+    ],
+    "pushed_at": "2026-12-05T11:18:49",
+    "pushed_post": "2026-12-05_top3_推文.md"
   },
   "2612.06101v1": {
     "title": "Decodable, Not Transferable: Latent Actions Across Worlds",
-    "evaluated_at": "2026-12-04T18:54:33",
+    "evaluated_at": "2026-12-05T11:18:45",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6768,7 +6790,7 @@
   },
   "2612.06076v1": {
     "title": "Exploration through Splicing",
-    "evaluated_at": "2026-12-04T18:54:33",
+    "evaluated_at": "2026-12-05T11:18:45",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6784,7 +6806,23 @@
   },
   "2612.06044v1": {
     "title": "SeeingTouch: Grounding Touch in Vision for Contact-Rich Manipulation",
-    "evaluated_at": "2026-12-04T18:54:33",
+    "evaluated_at": "2026-12-05T11:18:45",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
+  },
+  "2612.05986v1": {
+    "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+    "evaluated_at": "2026-12-05T11:18:45",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6800,7 +6838,7 @@
   },
   "2612.05956v1": {
     "title": "The Camera Changes the Image, Not the Physics: Learning Robot Policies from View-Independent Consequences",
-    "evaluated_at": "2026-12-04T18:54:33",
+    "evaluated_at": "2026-12-05T11:18:45",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6816,7 +6854,23 @@
   },
   "2612.05803v1": {
     "title": "Cosmos as a Few-Shot Robot Learner",
-    "evaluated_at": "2026-12-04T18:54:34",
+    "evaluated_at": "2026-12-05T11:18:45",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
+  },
+  "2612.05724v1": {
+    "title": "GeXCo: Geometry-Aware World Model Conditioning for Biplanar X-ray-to-CT Reconstruction",
+    "evaluated_at": "2026-12-05T11:18:46",
     "score": 0,
     "scores": {
       "method_innovation": 0,
