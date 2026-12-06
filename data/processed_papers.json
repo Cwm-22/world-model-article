@@ -6774,7 +6774,7 @@
   },
   "2612.06101v1": {
     "title": "Decodable, Not Transferable: Latent Actions Across Worlds",
-    "evaluated_at": "2026-12-05T11:18:45",
+    "evaluated_at": "2026-12-06T10:57:05",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6786,11 +6786,13 @@
     "comment": "（评估失败，已跳过）",
     "sources": [
       "arxiv"
-    ]
+    ],
+    "pushed_at": "2026-12-06T10:57:07",
+    "pushed_post": "2026-12-06_top3_推文.md"
   },
   "2612.06076v1": {
     "title": "Exploration through Splicing",
-    "evaluated_at": "2026-12-05T11:18:45",
+    "evaluated_at": "2026-12-06T10:57:05",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6802,11 +6804,13 @@
     "comment": "（评估失败，已跳过）",
     "sources": [
       "arxiv"
-    ]
+    ],
+    "pushed_at": "2026-12-06T10:57:07",
+    "pushed_post": "2026-12-06_top3_推文.md"
   },
   "2612.06044v1": {
     "title": "SeeingTouch: Grounding Touch in Vision for Contact-Rich Manipulation",
-    "evaluated_at": "2026-12-05T11:18:45",
+    "evaluated_at": "2026-12-06T10:57:05",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6818,11 +6822,13 @@
     "comment": "（评估失败，已跳过）",
     "sources": [
       "arxiv"
-    ]
+    ],
+    "pushed_at": "2026-12-06T10:57:07",
+    "pushed_post": "2026-12-06_top3_推文.md"
   },
   "2612.05986v1": {
     "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
-    "evaluated_at": "2026-12-05T11:18:45",
+    "evaluated_at": "2026-12-06T10:57:05",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6838,7 +6844,7 @@
   },
   "2612.05956v1": {
     "title": "The Camera Changes the Image, Not the Physics: Learning Robot Policies from View-Independent Consequences",
-    "evaluated_at": "2026-12-05T11:18:45",
+    "evaluated_at": "2026-12-06T10:57:05",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6854,7 +6860,7 @@
   },
   "2612.05803v1": {
     "title": "Cosmos as a Few-Shot Robot Learner",
-    "evaluated_at": "2026-12-05T11:18:45",
+    "evaluated_at": "2026-12-06T10:57:05",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6870,7 +6876,55 @@
   },
   "2612.05724v1": {
     "title": "GeXCo: Geometry-Aware World Model Conditioning for Biplanar X-ray-to-CT Reconstruction",
-    "evaluated_at": "2026-12-05T11:18:46",
+    "evaluated_at": "2026-12-06T10:57:05",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
+  },
+  "2612.05651v1": {
+    "title": "Biomedical Self-Supervised Learning using Sequential and Action-Conditioned Prediction: A Proof of Concept in Histopathology",
+    "evaluated_at": "2026-12-06T10:57:05",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
+  },
+  "2612.05638v1": {
+    "title": "One Memory, Three Interfaces: Aligned Latent Codes for Shared World Memory and the Capacity-Interference Limit",
+    "evaluated_at": "2026-12-06T10:57:05",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
+  },
+  "2612.05524v1": {
+    "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+    "evaluated_at": "2026-12-06T10:57:07",
     "score": 0,
     "scores": {
       "method_innovation": 0,
