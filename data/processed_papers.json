@@ -6826,9 +6826,63 @@
     "pushed_at": "2026-12-06T10:57:07",
     "pushed_post": "2026-12-06_top3_推文.md"
   },
-  "2612.05986v1": {
-    "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
-    "evaluated_at": "2026-12-06T10:57:05",
+  "2612.06903v1": {
+    "title": "PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution",
+    "evaluated_at": "2026-12-07T10:59:45",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-07T11:00:01",
+    "pushed_post": "2026-12-07_top3_推文.md"
+  },
+  "2612.06840v1": {
+    "title": "Learning Persistent-State World Models from Video",
+    "evaluated_at": "2026-12-07T10:59:45",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-07T11:00:01",
+    "pushed_post": "2026-12-07_top3_推文.md"
+  },
+  "2612.06836v1": {
+    "title": "$Φ$-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation",
+    "evaluated_at": "2026-12-07T10:59:45",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-07T11:00:01",
+    "pushed_post": "2026-12-07_top3_推文.md"
+  },
+  "2612.06735v1": {
+    "title": "World Model Predictive Safety Filtering",
+    "evaluated_at": "2026-12-07T10:59:45",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6842,9 +6896,9 @@
       "arxiv"
     ]
   },
-  "2612.05956v1": {
-    "title": "The Camera Changes the Image, Not the Physics: Learning Robot Policies from View-Independent Consequences",
-    "evaluated_at": "2026-12-06T10:57:05",
+  "2612.06637v1": {
+    "title": "Efficient Latent Planning with Pretrained Encoders",
+    "evaluated_at": "2026-12-07T10:59:45",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6858,9 +6912,9 @@
       "arxiv"
     ]
   },
-  "2612.05803v1": {
-    "title": "Cosmos as a Few-Shot Robot Learner",
-    "evaluated_at": "2026-12-06T10:57:05",
+  "2612.06631v1": {
+    "title": "Ithaca: Geometry-Aware 3D Memory for Revisiting Generated Worlds",
+    "evaluated_at": "2026-12-07T10:59:45",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6874,9 +6928,9 @@
       "arxiv"
     ]
   },
-  "2612.05724v1": {
-    "title": "GeXCo: Geometry-Aware World Model Conditioning for Biplanar X-ray-to-CT Reconstruction",
-    "evaluated_at": "2026-12-06T10:57:05",
+  "2612.06623v1": {
+    "title": "FAR-1: a robotics-native omni-model",
+    "evaluated_at": "2026-12-07T10:59:45",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6890,9 +6944,9 @@
       "arxiv"
     ]
   },
-  "2612.05651v1": {
-    "title": "Biomedical Self-Supervised Learning using Sequential and Action-Conditioned Prediction: A Proof of Concept in Histopathology",
-    "evaluated_at": "2026-12-06T10:57:05",
+  "2612.06567v1": {
+    "title": "SirenScene: Evaluating Video World Models in Emergency-Vehicle Scenarios",
+    "evaluated_at": "2026-12-07T10:59:45",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6906,9 +6960,9 @@
       "arxiv"
     ]
   },
-  "2612.05638v1": {
-    "title": "One Memory, Three Interfaces: Aligned Latent Codes for Shared World Memory and the Capacity-Interference Limit",
-    "evaluated_at": "2026-12-06T10:57:05",
+  "2612.06486v1": {
+    "title": "MemCWM: Memory for Revisits in Code World Models",
+    "evaluated_at": "2026-12-07T10:59:45",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6922,9 +6976,9 @@
       "arxiv"
     ]
   },
-  "2612.05524v1": {
-    "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
-    "evaluated_at": "2026-12-06T10:57:07",
+  "2612.06431v1": {
+    "title": "$Ψ_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation",
+    "evaluated_at": "2026-12-07T10:59:46",
     "score": 0,
     "scores": {
       "method_innovation": 0,
