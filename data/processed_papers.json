@@ -6880,9 +6880,63 @@
     "pushed_at": "2026-12-07T11:00:01",
     "pushed_post": "2026-12-07_top3_推文.md"
   },
-  "2612.06735v1": {
-    "title": "World Model Predictive Safety Filtering",
-    "evaluated_at": "2026-12-07T10:59:45",
+  "2612.11499v1": {
+    "title": "HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation",
+    "evaluated_at": "2026-12-08T15:24:09",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-08T15:24:26",
+    "pushed_post": "2026-12-08_top3_推文.md"
+  },
+  "2612.11367v1": {
+    "title": "Realistic but Not Reactive? Decomposing How Learned World Models Predict the Effects of an Agent's Actions on Other Actors",
+    "evaluated_at": "2026-12-08T15:24:09",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-08T15:24:26",
+    "pushed_post": "2026-12-08_top3_推文.md"
+  },
+  "2612.11319v1": {
+    "title": "VidPhysOracle: Benchmarking Video World Models Against Physically Grounded Futures",
+    "evaluated_at": "2026-12-08T15:24:09",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-08T15:24:26",
+    "pushed_post": "2026-12-08_top3_推文.md"
+  },
+  "2612.11224v1": {
+    "title": "Peekaboo: Visibility-Adaptive World-Action Models for Occlusion-Robust UAV Tracking",
+    "evaluated_at": "2026-12-08T15:24:09",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6896,9 +6950,9 @@
       "arxiv"
     ]
   },
-  "2612.06637v1": {
-    "title": "Efficient Latent Planning with Pretrained Encoders",
-    "evaluated_at": "2026-12-07T10:59:45",
+  "2612.11204v1": {
+    "title": "Learn to Drive, Then Drive to Learn: Re-Querying World-Model Experts for One Closed-Loop Policy",
+    "evaluated_at": "2026-12-08T15:24:09",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6912,9 +6966,9 @@
       "arxiv"
     ]
   },
-  "2612.06631v1": {
-    "title": "Ithaca: Geometry-Aware 3D Memory for Revisiting Generated Worlds",
-    "evaluated_at": "2026-12-07T10:59:45",
+  "2612.11135v1": {
+    "title": "AnyWM: One World Model Reads Any VLA's Trajectory to Anticipate Hidden Motion",
+    "evaluated_at": "2026-12-08T15:24:09",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6928,9 +6982,9 @@
       "arxiv"
     ]
   },
-  "2612.06623v1": {
-    "title": "FAR-1: a robotics-native omni-model",
-    "evaluated_at": "2026-12-07T10:59:45",
+  "2612.11069v1": {
+    "title": "RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play",
+    "evaluated_at": "2026-12-08T15:24:09",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6944,9 +6998,9 @@
       "arxiv"
     ]
   },
-  "2612.06567v1": {
-    "title": "SirenScene: Evaluating Video World Models in Emergency-Vehicle Scenarios",
-    "evaluated_at": "2026-12-07T10:59:45",
+  "2612.11015v1": {
+    "title": "W-MoE: Predictive World-Model-Grounded Routing for Residual Flow Skill Experts",
+    "evaluated_at": "2026-12-08T15:24:09",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6960,9 +7014,9 @@
       "arxiv"
     ]
   },
-  "2612.06486v1": {
-    "title": "MemCWM: Memory for Revisits in Code World Models",
-    "evaluated_at": "2026-12-07T10:59:45",
+  "2612.10827v1": {
+    "title": "NFL-World: A Multimodal World Model for Understanding American Football Plays",
+    "evaluated_at": "2026-12-08T15:24:09",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -6976,9 +7030,9 @@
       "arxiv"
     ]
   },
-  "2612.06431v1": {
-    "title": "$Ψ_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation",
-    "evaluated_at": "2026-12-07T10:59:46",
+  "2612.10737v1": {
+    "title": "What Does a Model Learn from a Changing World?",
+    "evaluated_at": "2026-12-08T15:24:11",
     "score": 0,
     "scores": {
       "method_innovation": 0,
