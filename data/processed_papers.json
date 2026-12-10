@@ -6988,9 +6988,63 @@
     "pushed_at": "2026-12-09T14:23:08",
     "pushed_post": "2026-12-09_top3_推文.md"
   },
-  "2612.13258v1": {
-    "title": "WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis",
-    "evaluated_at": "2026-12-09T14:23:06",
+  "2612.15315v1": {
+    "title": "MoLaW: Motion-Aligned Laplace-Pole Memory with Wavelet Refinement for All-in-One Video Restoration",
+    "evaluated_at": "2026-12-10T18:08:54",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-10T18:09:10",
+    "pushed_post": "2026-12-10_top3_推文.md"
+  },
+  "2612.15307v1": {
+    "title": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction",
+    "evaluated_at": "2026-12-10T18:08:54",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-10T18:09:10",
+    "pushed_post": "2026-12-10_top3_推文.md"
+  },
+  "2612.15249v1": {
+    "title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
+    "evaluated_at": "2026-12-10T18:08:54",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-10T18:09:10",
+    "pushed_post": "2026-12-10_top3_推文.md"
+  },
+  "2612.15228v1": {
+    "title": "RoboExam: A Shared-Task Benchmark for Robotic Components and Systems",
+    "evaluated_at": "2026-12-10T18:08:54",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7004,9 +7058,9 @@
       "arxiv"
     ]
   },
-  "2612.13205v1": {
-    "title": "JanusWorld: Your World Generator is Also a World Memorizer",
-    "evaluated_at": "2026-12-09T14:23:06",
+  "2612.15199v1": {
+    "title": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding",
+    "evaluated_at": "2026-12-10T18:08:54",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7020,9 +7074,9 @@
       "arxiv"
     ]
   },
-  "2612.13192v1": {
-    "title": "GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling",
-    "evaluated_at": "2026-12-09T14:23:06",
+  "2612.15111v1": {
+    "title": "AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots",
+    "evaluated_at": "2026-12-10T18:08:54",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7036,9 +7090,9 @@
       "arxiv"
     ]
   },
-  "2612.13170v1": {
-    "title": "ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models",
-    "evaluated_at": "2026-12-09T14:23:06",
+  "2612.15047v1": {
+    "title": "Pot of Gold: Efficient and Performant Evolutionary Policy Mixtures for Deep Reinforcement Learning",
+    "evaluated_at": "2026-12-10T18:08:54",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7052,9 +7106,9 @@
       "arxiv"
     ]
   },
-  "2612.13168v1": {
-    "title": "WorldRehearsal: A Training-Free Agent System for Control and Memory in Video World Models",
-    "evaluated_at": "2026-12-09T14:23:06",
+  "2612.15008v1": {
+    "title": "AMODE: Action-Grounded Motion Decomposition for Efficient Visual World Models",
+    "evaluated_at": "2026-12-10T18:08:54",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7068,9 +7122,9 @@
       "arxiv"
     ]
   },
-  "2612.13049v1": {
-    "title": "ExoRoute: Activity-Aware Exocentric Conditioning for Exocentric-to-Egocentric Video Generation",
-    "evaluated_at": "2026-12-09T14:23:06",
+  "2612.14899v1": {
+    "title": "MT-RWM: A Multi-Terrain Robotic World Model for Sample-Efficient Training of Quadrupedal Locomotion Policies",
+    "evaluated_at": "2026-12-10T18:08:54",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7084,9 +7138,9 @@
       "arxiv"
     ]
   },
-  "2612.13043v1": {
-    "title": "RayMem: Ray-Indexed Memory for Consistent Video World Models",
-    "evaluated_at": "2026-12-09T14:23:07",
+  "2612.14854v1": {
+    "title": "FAWN: Future-Aligned World-Model Navigation",
+    "evaluated_at": "2026-12-10T18:08:56",
     "score": 0,
     "scores": {
       "method_innovation": 0,
