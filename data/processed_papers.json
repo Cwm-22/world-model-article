@@ -7042,9 +7042,63 @@
     "pushed_at": "2026-12-10T18:09:10",
     "pushed_post": "2026-12-10_top3_推文.md"
   },
-  "2612.15228v1": {
-    "title": "RoboExam: A Shared-Task Benchmark for Robotic Components and Systems",
-    "evaluated_at": "2026-12-10T18:08:54",
+  "2612.17317v1": {
+    "title": "CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids",
+    "evaluated_at": "2026-12-11T19:22:16",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-11T19:22:23",
+    "pushed_post": "2026-12-11_top3_推文.md"
+  },
+  "2612.17284v1": {
+    "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+    "evaluated_at": "2026-12-11T19:22:16",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-11T19:22:23",
+    "pushed_post": "2026-12-11_top3_推文.md"
+  },
+  "2612.17206v1": {
+    "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
+    "evaluated_at": "2026-12-11T19:22:16",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-11T19:22:23",
+    "pushed_post": "2026-12-11_top3_推文.md"
+  },
+  "2612.17126v1": {
+    "title": "Boosting Driving World Models with LiDAR Supervision",
+    "evaluated_at": "2026-12-11T19:22:16",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7058,9 +7112,9 @@
       "arxiv"
     ]
   },
-  "2612.15199v1": {
-    "title": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding",
-    "evaluated_at": "2026-12-10T18:08:54",
+  "2612.17071v1": {
+    "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
+    "evaluated_at": "2026-12-11T19:22:16",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7074,9 +7128,9 @@
       "arxiv"
     ]
   },
-  "2612.15111v1": {
-    "title": "AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots",
-    "evaluated_at": "2026-12-10T18:08:54",
+  "2612.16990v1": {
+    "title": "PersistentMem: Continual 3D Memory for Long-Horizon Video World Models",
+    "evaluated_at": "2026-12-11T19:22:16",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7090,9 +7144,9 @@
       "arxiv"
     ]
   },
-  "2612.15047v1": {
-    "title": "Pot of Gold: Efficient and Performant Evolutionary Policy Mixtures for Deep Reinforcement Learning",
-    "evaluated_at": "2026-12-10T18:08:54",
+  "2612.16972v1": {
+    "title": "Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models",
+    "evaluated_at": "2026-12-11T19:22:16",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7106,9 +7160,9 @@
       "arxiv"
     ]
   },
-  "2612.15008v1": {
-    "title": "AMODE: Action-Grounded Motion Decomposition for Efficient Visual World Models",
-    "evaluated_at": "2026-12-10T18:08:54",
+  "2612.16738v1": {
+    "title": "When Good Plans Rank Low: A Geometry-Guided Planner for Visual World Models",
+    "evaluated_at": "2026-12-11T19:22:16",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7122,9 +7176,9 @@
       "arxiv"
     ]
   },
-  "2612.14899v1": {
-    "title": "MT-RWM: A Multi-Terrain Robotic World Model for Sample-Efficient Training of Quadrupedal Locomotion Policies",
-    "evaluated_at": "2026-12-10T18:08:54",
+  "2612.16729v1": {
+    "title": "Learning to Backpropagate via Coupled Direct Feedback Dynamics",
+    "evaluated_at": "2026-12-11T19:22:16",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7138,9 +7192,9 @@
       "arxiv"
     ]
   },
-  "2612.14854v1": {
-    "title": "FAWN: Future-Aligned World-Model Navigation",
-    "evaluated_at": "2026-12-10T18:08:56",
+  "2612.16464v1": {
+    "title": "AssetWeave: Closing the Asset-to-Data Loop for Contact-Rich Robot Learning",
+    "evaluated_at": "2026-12-11T19:22:18",
     "score": 0,
     "scores": {
       "method_innovation": 0,
