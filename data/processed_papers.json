@@ -7096,9 +7096,63 @@
     "pushed_at": "2026-12-11T19:22:23",
     "pushed_post": "2026-12-11_top3_推文.md"
   },
+  "2612.17246v1": {
+    "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+    "evaluated_at": "2026-12-12T19:41:46",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-12T19:41:54",
+    "pushed_post": "2026-12-12_top3_推文.md"
+  },
+  "2612.17162v1": {
+    "title": "DONK: Multiplayer World Models with Generative World State",
+    "evaluated_at": "2026-12-12T19:41:46",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-12T19:41:54",
+    "pushed_post": "2026-12-12_top3_推文.md"
+  },
+  "2612.17132v1": {
+    "title": "Real-Time VLAs with World Model Foresight",
+    "evaluated_at": "2026-12-12T19:41:46",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-12T19:41:54",
+    "pushed_post": "2026-12-12_top3_推文.md"
+  },
   "2612.17126v1": {
     "title": "Boosting Driving World Models with LiDAR Supervision",
-    "evaluated_at": "2026-12-11T19:22:16",
+    "evaluated_at": "2026-12-12T19:41:46",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7114,7 +7168,7 @@
   },
   "2612.17071v1": {
     "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
-    "evaluated_at": "2026-12-11T19:22:16",
+    "evaluated_at": "2026-12-12T19:41:46",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7130,7 +7184,7 @@
   },
   "2612.16990v1": {
     "title": "PersistentMem: Continual 3D Memory for Long-Horizon Video World Models",
-    "evaluated_at": "2026-12-11T19:22:16",
+    "evaluated_at": "2026-12-12T19:41:46",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7146,7 +7200,7 @@
   },
   "2612.16972v1": {
     "title": "Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models",
-    "evaluated_at": "2026-12-11T19:22:16",
+    "evaluated_at": "2026-12-12T19:41:46",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7162,7 +7216,7 @@
   },
   "2612.16738v1": {
     "title": "When Good Plans Rank Low: A Geometry-Guided Planner for Visual World Models",
-    "evaluated_at": "2026-12-11T19:22:16",
+    "evaluated_at": "2026-12-12T19:41:46",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7178,7 +7232,7 @@
   },
   "2612.16729v1": {
     "title": "Learning to Backpropagate via Coupled Direct Feedback Dynamics",
-    "evaluated_at": "2026-12-11T19:22:16",
+    "evaluated_at": "2026-12-12T19:41:46",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7194,7 +7248,7 @@
   },
   "2612.16464v1": {
     "title": "AssetWeave: Closing the Asset-to-Data Loop for Contact-Rich Robot Learning",
-    "evaluated_at": "2026-12-11T19:22:18",
+    "evaluated_at": "2026-12-12T19:41:47",
     "score": 0,
     "scores": {
       "method_innovation": 0,
