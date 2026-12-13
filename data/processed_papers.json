@@ -7152,7 +7152,7 @@
   },
   "2612.17126v1": {
     "title": "Boosting Driving World Models with LiDAR Supervision",
-    "evaluated_at": "2026-12-12T19:41:46",
+    "evaluated_at": "2026-12-13T17:25:31",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7164,11 +7164,13 @@
     "comment": "（评估失败，已跳过）",
     "sources": [
       "arxiv"
-    ]
+    ],
+    "pushed_at": "2026-12-13T17:25:36",
+    "pushed_post": "2026-12-13_top3_推文.md"
   },
   "2612.17071v1": {
     "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
-    "evaluated_at": "2026-12-12T19:41:46",
+    "evaluated_at": "2026-12-13T17:25:31",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7180,11 +7182,13 @@
     "comment": "（评估失败，已跳过）",
     "sources": [
       "arxiv"
-    ]
+    ],
+    "pushed_at": "2026-12-13T17:25:36",
+    "pushed_post": "2026-12-13_top3_推文.md"
   },
   "2612.16990v1": {
     "title": "PersistentMem: Continual 3D Memory for Long-Horizon Video World Models",
-    "evaluated_at": "2026-12-12T19:41:46",
+    "evaluated_at": "2026-12-13T17:25:31",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7196,11 +7200,13 @@
     "comment": "（评估失败，已跳过）",
     "sources": [
       "arxiv"
-    ]
+    ],
+    "pushed_at": "2026-12-13T17:25:36",
+    "pushed_post": "2026-12-13_top3_推文.md"
   },
   "2612.16972v1": {
     "title": "Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models",
-    "evaluated_at": "2026-12-12T19:41:46",
+    "evaluated_at": "2026-12-13T17:25:31",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7216,7 +7222,7 @@
   },
   "2612.16738v1": {
     "title": "When Good Plans Rank Low: A Geometry-Guided Planner for Visual World Models",
-    "evaluated_at": "2026-12-12T19:41:46",
+    "evaluated_at": "2026-12-13T17:25:31",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7232,7 +7238,7 @@
   },
   "2612.16729v1": {
     "title": "Learning to Backpropagate via Coupled Direct Feedback Dynamics",
-    "evaluated_at": "2026-12-12T19:41:46",
+    "evaluated_at": "2026-12-13T17:25:31",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7248,7 +7254,55 @@
   },
   "2612.16464v1": {
     "title": "AssetWeave: Closing the Asset-to-Data Loop for Contact-Rich Robot Learning",
-    "evaluated_at": "2026-12-12T19:41:47",
+    "evaluated_at": "2026-12-13T17:25:31",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
+  },
+  "2612.16406v1": {
+    "title": "WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors",
+    "evaluated_at": "2026-12-13T17:25:31",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
+  },
+  "2612.16392v1": {
+    "title": "TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback",
+    "evaluated_at": "2026-12-13T17:25:31",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
+  },
+  "2612.16377v1": {
+    "title": "Vfly: Learning Visual Dynamics for Drone Flight",
+    "evaluated_at": "2026-12-13T17:25:33",
     "score": 0,
     "scores": {
       "method_innovation": 0,
