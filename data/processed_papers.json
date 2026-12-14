@@ -7204,9 +7204,63 @@
     "pushed_at": "2026-12-13T17:25:36",
     "pushed_post": "2026-12-13_top3_推文.md"
   },
-  "2612.16972v1": {
-    "title": "Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models",
-    "evaluated_at": "2026-12-13T17:25:31",
+  "2612.18975v1": {
+    "title": "Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2",
+    "evaluated_at": "2026-12-14T17:49:34",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-14T17:49:36",
+    "pushed_post": "2026-12-14_top3_推文.md"
+  },
+  "2612.18908v1": {
+    "title": "cNODE: A Continuous-Time Neural ODE Transformer for Early Sepsis Prediction",
+    "evaluated_at": "2026-12-14T17:49:34",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-14T17:49:36",
+    "pushed_post": "2026-12-14_top3_推文.md"
+  },
+  "2612.18840v1": {
+    "title": "Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry",
+    "evaluated_at": "2026-12-14T17:49:34",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-14T17:49:36",
+    "pushed_post": "2026-12-14_top3_推文.md"
+  },
+  "2612.18615v1": {
+    "title": "DECODE: Decoupling Unpredictable Content from Drift in Self-Distillation for Long Autoregressive Video Generation",
+    "evaluated_at": "2026-12-14T17:49:34",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7220,9 +7274,9 @@
       "arxiv"
     ]
   },
-  "2612.16738v1": {
-    "title": "When Good Plans Rank Low: A Geometry-Guided Planner for Visual World Models",
-    "evaluated_at": "2026-12-13T17:25:31",
+  "2612.18505v1": {
+    "title": "SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients",
+    "evaluated_at": "2026-12-14T17:49:34",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7236,9 +7290,9 @@
       "arxiv"
     ]
   },
-  "2612.16729v1": {
-    "title": "Learning to Backpropagate via Coupled Direct Feedback Dynamics",
-    "evaluated_at": "2026-12-13T17:25:31",
+  "2612.18403v1": {
+    "title": "WorldMemory: Unifying Recall and Prediction in World Action Models",
+    "evaluated_at": "2026-12-14T17:49:34",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7252,9 +7306,9 @@
       "arxiv"
     ]
   },
-  "2612.16464v1": {
-    "title": "AssetWeave: Closing the Asset-to-Data Loop for Contact-Rich Robot Learning",
-    "evaluated_at": "2026-12-13T17:25:31",
+  "2612.18338v1": {
+    "title": "WorldTriage: Typed Evidence Repair for Multimodal World Models",
+    "evaluated_at": "2026-12-14T17:49:34",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7268,9 +7322,9 @@
       "arxiv"
     ]
   },
-  "2612.16406v1": {
-    "title": "WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors",
-    "evaluated_at": "2026-12-13T17:25:31",
+  "2612.18259v1": {
+    "title": "ProtWorld: An Action-Conditioned World Model of Protein Molecular Dynamics",
+    "evaluated_at": "2026-12-14T17:49:34",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7284,9 +7338,9 @@
       "arxiv"
     ]
   },
-  "2612.16392v1": {
-    "title": "TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback",
-    "evaluated_at": "2026-12-13T17:25:31",
+  "2612.18243v1": {
+    "title": "Imagine Beyond, Plan the Next: Future-Context Planning with Latent World Models",
+    "evaluated_at": "2026-12-14T17:49:34",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7300,9 +7354,9 @@
       "arxiv"
     ]
   },
-  "2612.16377v1": {
-    "title": "Vfly: Learning Visual Dynamics for Drone Flight",
-    "evaluated_at": "2026-12-13T17:25:33",
+  "2612.18040v1": {
+    "title": "Learning Stable Visual Tokens for Predictive Robot Control",
+    "evaluated_at": "2026-12-14T17:49:35",
     "score": 0,
     "scores": {
       "method_innovation": 0,
