@@ -7258,9 +7258,63 @@
     "pushed_at": "2026-12-14T17:49:36",
     "pushed_post": "2026-12-14_top3_推文.md"
   },
-  "2612.18615v1": {
-    "title": "DECODE: Decoupling Unpredictable Content from Drift in Self-Distillation for Long Autoregressive Video Generation",
-    "evaluated_at": "2026-12-14T17:49:34",
+  "2612.22962v1": {
+    "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+    "evaluated_at": "2026-12-15T23:54:53",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-15T23:54:56",
+    "pushed_post": "2026-12-15_top3_推文.md"
+  },
+  "2612.22953v1": {
+    "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+    "evaluated_at": "2026-12-15T23:54:53",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-15T23:54:56",
+    "pushed_post": "2026-12-15_top3_推文.md"
+  },
+  "2612.22951v1": {
+    "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+    "evaluated_at": "2026-12-15T23:54:53",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-15T23:54:56",
+    "pushed_post": "2026-12-15_top3_推文.md"
+  },
+  "2612.22806v1": {
+    "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+    "evaluated_at": "2026-12-15T23:54:53",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7274,9 +7328,9 @@
       "arxiv"
     ]
   },
-  "2612.18505v1": {
-    "title": "SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients",
-    "evaluated_at": "2026-12-14T17:49:34",
+  "2612.22564v1": {
+    "title": "4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling",
+    "evaluated_at": "2026-12-15T23:54:53",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7290,9 +7344,9 @@
       "arxiv"
     ]
   },
-  "2612.18403v1": {
-    "title": "WorldMemory: Unifying Recall and Prediction in World Action Models",
-    "evaluated_at": "2026-12-14T17:49:34",
+  "2612.22529v1": {
+    "title": "I-HWM: Identifiable Phase Space for Hamiltonian World Models",
+    "evaluated_at": "2026-12-15T23:54:53",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7306,9 +7360,9 @@
       "arxiv"
     ]
   },
-  "2612.18338v1": {
-    "title": "WorldTriage: Typed Evidence Repair for Multimodal World Models",
-    "evaluated_at": "2026-12-14T17:49:34",
+  "2612.22378v1": {
+    "title": "MRAS-WM: Test-Time Adaptation of Frozen World Models for Predictive Action Selection",
+    "evaluated_at": "2026-12-15T23:54:53",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7322,9 +7376,9 @@
       "arxiv"
     ]
   },
-  "2612.18259v1": {
-    "title": "ProtWorld: An Action-Conditioned World Model of Protein Molecular Dynamics",
-    "evaluated_at": "2026-12-14T17:49:34",
+  "2612.22331v1": {
+    "title": "Drift-JEPA: Drift-Aware Joint-Embedding Predictive World Models for Long-Horizon Visual Planning",
+    "evaluated_at": "2026-12-15T23:54:53",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7338,9 +7392,9 @@
       "arxiv"
     ]
   },
-  "2612.18243v1": {
-    "title": "Imagine Beyond, Plan the Next: Future-Context Planning with Latent World Models",
-    "evaluated_at": "2026-12-14T17:49:34",
+  "2612.22322v1": {
+    "title": "Planning from Imitation: Slow Features and On-Policy Data for JEPA World Models",
+    "evaluated_at": "2026-12-15T23:54:53",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7354,9 +7408,9 @@
       "arxiv"
     ]
   },
-  "2612.18040v1": {
-    "title": "Learning Stable Visual Tokens for Predictive Robot Control",
-    "evaluated_at": "2026-12-14T17:49:35",
+  "2612.22219v1": {
+    "title": "When Can Patient Models Support Virtual Control Arms? A World Model and a Clinical Language Model on 72 Oncology Trials",
+    "evaluated_at": "2026-12-15T23:54:55",
     "score": 0,
     "scores": {
       "method_innovation": 0,
