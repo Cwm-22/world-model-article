@@ -7312,9 +7312,63 @@
     "pushed_at": "2026-12-15T23:54:56",
     "pushed_post": "2026-12-15_top3_推文.md"
   },
-  "2612.22806v1": {
-    "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
-    "evaluated_at": "2026-12-15T23:54:53",
+  "2612.25140v1": {
+    "title": "Tour the World Using Internet Photos",
+    "evaluated_at": "2026-12-16T17:42:09",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-16T17:42:14",
+    "pushed_post": "2026-12-16_top3_推文.md"
+  },
+  "2612.25011v1": {
+    "title": "BADAS-3-Edge: A Driving World Model That Runs on the Dashcam",
+    "evaluated_at": "2026-12-16T17:42:09",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-16T17:42:14",
+    "pushed_post": "2026-12-16_top3_推文.md"
+  },
+  "2612.24933v1": {
+    "title": "HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling",
+    "evaluated_at": "2026-12-16T17:42:09",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-16T17:42:14",
+    "pushed_post": "2026-12-16_top3_推文.md"
+  },
+  "2612.24874v1": {
+    "title": "Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors",
+    "evaluated_at": "2026-12-16T17:42:09",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7328,9 +7382,9 @@
       "arxiv"
     ]
   },
-  "2612.22564v1": {
-    "title": "4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling",
-    "evaluated_at": "2026-12-15T23:54:53",
+  "2612.24638v1": {
+    "title": "Learning Motion Priors for Robust Human-Like Path-Conditioned Humanoid Whole-Body Control",
+    "evaluated_at": "2026-12-16T17:42:09",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7344,9 +7398,9 @@
       "arxiv"
     ]
   },
-  "2612.22529v1": {
-    "title": "I-HWM: Identifiable Phase Space for Hamiltonian World Models",
-    "evaluated_at": "2026-12-15T23:54:53",
+  "2612.24587v1": {
+    "title": "World Models for Visual Fusion: Persistent Scene Estimation under Sensor Degradation",
+    "evaluated_at": "2026-12-16T17:42:09",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7360,9 +7414,9 @@
       "arxiv"
     ]
   },
-  "2612.22378v1": {
-    "title": "MRAS-WM: Test-Time Adaptation of Frozen World Models for Predictive Action Selection",
-    "evaluated_at": "2026-12-15T23:54:53",
+  "2612.24502v1": {
+    "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
+    "evaluated_at": "2026-12-16T17:42:09",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7376,9 +7430,9 @@
       "arxiv"
     ]
   },
-  "2612.22331v1": {
-    "title": "Drift-JEPA: Drift-Aware Joint-Embedding Predictive World Models for Long-Horizon Visual Planning",
-    "evaluated_at": "2026-12-15T23:54:53",
+  "2612.24488v1": {
+    "title": "Film World Model: Films as Observations of Executable Worlds",
+    "evaluated_at": "2026-12-16T17:42:09",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7392,9 +7446,9 @@
       "arxiv"
     ]
   },
-  "2612.22322v1": {
-    "title": "Planning from Imitation: Slow Features and On-Policy Data for JEPA World Models",
-    "evaluated_at": "2026-12-15T23:54:53",
+  "2612.24422v1": {
+    "title": "CoFa-Plan: Compact Factorized World Models for Generative Visual Planning",
+    "evaluated_at": "2026-12-16T17:42:09",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7408,9 +7462,9 @@
       "arxiv"
     ]
   },
-  "2612.22219v1": {
-    "title": "When Can Patient Models Support Virtual Control Arms? A World Model and a Clinical Language Model on 72 Oncology Trials",
-    "evaluated_at": "2026-12-15T23:54:55",
+  "2612.24283v1": {
+    "title": "Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems",
+    "evaluated_at": "2026-12-16T17:42:11",
     "score": 0,
     "scores": {
       "method_innovation": 0,
