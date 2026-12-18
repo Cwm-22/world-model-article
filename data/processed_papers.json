@@ -7365,5 +7365,171 @@
     ],
     "pushed_at": "2026-12-16T17:42:14",
     "pushed_post": "2026-12-16_top3_推文.md"
+  },
+  "2612.27022v1": {
+    "title": "HandLoop: A Vision-in-the-Loop Trajectory World Model for 3D Hand Motion Reconstruction",
+    "evaluated_at": "2026-12-18T09:11:43",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-18T09:11:47",
+    "pushed_post": "2026-12-18_top3_推文.md"
+  },
+  "2612.26977v1": {
+    "title": "PAWM+: A Policy-Agnostic Plug-in World Model for Generalist Production Scheduling via Latent Action Imagination",
+    "evaluated_at": "2026-12-18T09:11:43",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-18T09:11:47",
+    "pushed_post": "2026-12-18_top3_推文.md"
+  },
+  "2612.26960v1": {
+    "title": "Generative Artificial Intelligence",
+    "evaluated_at": "2026-12-18T09:11:43",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-18T09:11:47",
+    "pushed_post": "2026-12-18_top3_推文.md"
+  },
+  "2612.26944v1": {
+    "title": "Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops",
+    "evaluated_at": "2026-12-18T09:11:43",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
+  },
+  "2612.26939v1": {
+    "title": "EtherWM: Large Video Models for Minute-Long Robot World Modeling",
+    "evaluated_at": "2026-12-18T09:11:43",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
+  },
+  "2612.26920v1": {
+    "title": "TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning",
+    "evaluated_at": "2026-12-18T09:11:43",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
+  },
+  "2612.26808v1": {
+    "title": "Towards a medical world model: architecture, roadmap and endgame",
+    "evaluated_at": "2026-12-18T09:11:43",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
+  },
+  "2612.26709v1": {
+    "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+    "evaluated_at": "2026-12-18T09:11:43",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
+  },
+  "2612.26681v1": {
+    "title": "Context as Action: Composable Language Interventions for Time-Series World Models",
+    "evaluated_at": "2026-12-18T09:11:43",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
+  },
+  "2612.26617v1": {
+    "title": "BlueprintAgent v2: Relation-Level Agent Control for Constructing Structural Digital Assets from Technical Drawings",
+    "evaluated_at": "2026-12-18T09:11:44",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
   }
 }
