@@ -7530,7 +7530,7 @@
   },
   "2612.29261v1": {
     "title": "Imitative Autonomous Play for Robotic World Model Data Collection",
-    "evaluated_at": "2026-12-20T08:25:54",
+    "evaluated_at": "2026-12-21T08:53:52",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7542,11 +7542,13 @@
     "comment": "（评估失败，已跳过）",
     "sources": [
       "arxiv"
-    ]
+    ],
+    "pushed_at": "2026-12-21T08:53:54",
+    "pushed_post": "2026-12-21_top3_推文.md"
   },
   "2612.29238v1": {
     "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
-    "evaluated_at": "2026-12-20T08:25:54",
+    "evaluated_at": "2026-12-21T08:53:52",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7558,11 +7560,13 @@
     "comment": "（评估失败，已跳过）",
     "sources": [
       "arxiv"
-    ]
+    ],
+    "pushed_at": "2026-12-21T08:53:54",
+    "pushed_post": "2026-12-21_top3_推文.md"
   },
   "2612.29191v1": {
     "title": "DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network",
-    "evaluated_at": "2026-12-20T08:25:54",
+    "evaluated_at": "2026-12-21T08:53:52",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7574,11 +7578,13 @@
     "comment": "（评估失败，已跳过）",
     "sources": [
       "arxiv"
-    ]
+    ],
+    "pushed_at": "2026-12-21T08:53:54",
+    "pushed_post": "2026-12-21_top3_推文.md"
   },
   "2612.29131v1": {
     "title": "EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis",
-    "evaluated_at": "2026-12-20T08:25:54",
+    "evaluated_at": "2026-12-21T08:53:52",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7594,7 +7600,7 @@
   },
   "2612.29130v1": {
     "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
-    "evaluated_at": "2026-12-20T08:25:54",
+    "evaluated_at": "2026-12-21T08:53:52",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7610,7 +7616,7 @@
   },
   "2612.29055v1": {
     "title": "URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes",
-    "evaluated_at": "2026-12-20T08:25:54",
+    "evaluated_at": "2026-12-21T08:53:52",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7626,7 +7632,55 @@
   },
   "2612.29054v1": {
     "title": "SceneRoll: Stable Unbounded 3D Gaussian Scene Generation with Diffusion Forcing",
-    "evaluated_at": "2026-12-20T08:25:56",
+    "evaluated_at": "2026-12-21T08:53:52",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
+  },
+  "2612.29037v1": {
+    "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+    "evaluated_at": "2026-12-21T08:53:52",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
+  },
+  "2612.28983v1": {
+    "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+    "evaluated_at": "2026-12-21T08:53:52",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
+  },
+  "2612.28941v1": {
+    "title": "LotusTea-Bench: Benchmarking Interaction-Induced State Memory in Video World Models",
+    "evaluated_at": "2026-12-21T08:53:53",
     "score": 0,
     "scores": {
       "method_innovation": 0,
