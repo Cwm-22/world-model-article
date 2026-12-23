@@ -7636,9 +7636,63 @@
     "pushed_at": "2026-12-22T10:59:55",
     "pushed_post": "2026-12-22_top3_推文.md"
   },
-  "2612.31641v1": {
-    "title": "Planning with Value-Aware Learned Goals for Hierarchical Reinforcement Learning",
-    "evaluated_at": "2026-12-22T10:59:38",
+  "2612.35528v1": {
+    "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+    "evaluated_at": "2026-12-23T09:57:08",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-23T09:57:11",
+    "pushed_post": "2026-12-23_top3_推文.md"
+  },
+  "2612.35525v1": {
+    "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+    "evaluated_at": "2026-12-23T09:57:08",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-23T09:57:11",
+    "pushed_post": "2026-12-23_top3_推文.md"
+  },
+  "2612.35449v1": {
+    "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+    "evaluated_at": "2026-12-23T09:57:08",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-23T09:57:11",
+    "pushed_post": "2026-12-23_top3_推文.md"
+  },
+  "2612.35444v1": {
+    "title": "You Only Dream Once: Checking Where Imagination Errors Differ in World-Model Planning",
+    "evaluated_at": "2026-12-23T09:57:08",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7652,9 +7706,9 @@
       "arxiv"
     ]
   },
-  "2612.31529v1": {
-    "title": "StateFlow: Modeling Out-of-Sight State Evolution of Video World Model",
-    "evaluated_at": "2026-12-22T10:59:38",
+  "2612.35332v1": {
+    "title": "Language-Reasoning JEPA: A Latent World Model for Planning over Language",
+    "evaluated_at": "2026-12-23T09:57:08",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7668,9 +7722,9 @@
       "arxiv"
     ]
   },
-  "2612.31362v1": {
-    "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
-    "evaluated_at": "2026-12-22T10:59:38",
+  "2612.35304v1": {
+    "title": "Do World Models Simulate Time Internally?",
+    "evaluated_at": "2026-12-23T09:57:08",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7684,9 +7738,9 @@
       "arxiv"
     ]
   },
-  "2612.31328v1": {
-    "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
-    "evaluated_at": "2026-12-22T10:59:38",
+  "2612.35269v1": {
+    "title": "LoopSync: Kinematics-Aligned Retrieval and Zero-Leakage KV Attention for Persistent Video World Models",
+    "evaluated_at": "2026-12-23T09:57:08",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7700,9 +7754,9 @@
       "arxiv"
     ]
   },
-  "2612.31136v1": {
-    "title": "Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics",
-    "evaluated_at": "2026-12-22T10:59:38",
+  "2612.35256v1": {
+    "title": "Evaluating Direct and Latent Fallback Predictors in Budget-Constrained, Anticipatory Tool-Based Simulation Question Answering",
+    "evaluated_at": "2026-12-23T09:57:08",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7716,9 +7770,9 @@
       "arxiv"
     ]
   },
-  "2612.31123v1": {
-    "title": "A scalable architecture for learning economic world models",
-    "evaluated_at": "2026-12-22T10:59:38",
+  "2612.35238v1": {
+    "title": "From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery",
+    "evaluated_at": "2026-12-23T09:57:08",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7732,9 +7786,9 @@
       "arxiv"
     ]
   },
-  "2612.31082v1": {
-    "title": "Physiological world models need an explicit model of observation",
-    "evaluated_at": "2026-12-22T10:59:40",
+  "2612.35237v1": {
+    "title": "CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models",
+    "evaluated_at": "2026-12-23T09:57:11",
     "score": 0,
     "scores": {
       "method_innovation": 0,
