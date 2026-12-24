@@ -7690,9 +7690,63 @@
     "pushed_at": "2026-12-23T09:57:11",
     "pushed_post": "2026-12-23_top3_推文.md"
   },
-  "2612.35444v1": {
-    "title": "You Only Dream Once: Checking Where Imagination Errors Differ in World-Model Planning",
-    "evaluated_at": "2026-12-23T09:57:08",
+  "2612.38307v1": {
+    "title": "MemReVeil: Agentic Predictive Multimodal Memory with Recursive Self-Improvement for Out-of-Sight Video Generation",
+    "evaluated_at": "2026-12-24T10:13:07",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-24T10:13:35",
+    "pushed_post": "2026-12-24_top3_推文.md"
+  },
+  "2612.38306v1": {
+    "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+    "evaluated_at": "2026-12-24T10:13:07",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-24T10:13:35",
+    "pushed_post": "2026-12-24_top3_推文.md"
+  },
+  "2612.38163v1": {
+    "title": "Litchi: A Multiscale Agentic Simulator for Physical AI",
+    "evaluated_at": "2026-12-24T10:13:07",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-24T10:13:35",
+    "pushed_post": "2026-12-24_top3_推文.md"
+  },
+  "2612.37969v1": {
+    "title": "Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan",
+    "evaluated_at": "2026-12-24T10:13:07",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7706,9 +7760,9 @@
       "arxiv"
     ]
   },
-  "2612.35332v1": {
-    "title": "Language-Reasoning JEPA: A Latent World Model for Planning over Language",
-    "evaluated_at": "2026-12-23T09:57:08",
+  "2612.37926v1": {
+    "title": "DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras",
+    "evaluated_at": "2026-12-24T10:13:07",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7722,9 +7776,9 @@
       "arxiv"
     ]
   },
-  "2612.35304v1": {
-    "title": "Do World Models Simulate Time Internally?",
-    "evaluated_at": "2026-12-23T09:57:08",
+  "2612.37900v1": {
+    "title": "Spectral Latent World Models for Cadence-Flexible Planning",
+    "evaluated_at": "2026-12-24T10:13:07",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7738,9 +7792,9 @@
       "arxiv"
     ]
   },
-  "2612.35269v1": {
-    "title": "LoopSync: Kinematics-Aligned Retrieval and Zero-Leakage KV Attention for Persistent Video World Models",
-    "evaluated_at": "2026-12-23T09:57:08",
+  "2612.37847v1": {
+    "title": "PAVE: Prompt-Aligned Video Exploration via Training-Free Inpainting-to-Video World Model",
+    "evaluated_at": "2026-12-24T10:13:07",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7754,9 +7808,9 @@
       "arxiv"
     ]
   },
-  "2612.35256v1": {
-    "title": "Evaluating Direct and Latent Fallback Predictors in Budget-Constrained, Anticipatory Tool-Based Simulation Question Answering",
-    "evaluated_at": "2026-12-23T09:57:08",
+  "2612.37754v1": {
+    "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
+    "evaluated_at": "2026-12-24T10:13:07",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7770,9 +7824,9 @@
       "arxiv"
     ]
   },
-  "2612.35238v1": {
-    "title": "From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery",
-    "evaluated_at": "2026-12-23T09:57:08",
+  "2612.37707v1": {
+    "title": "Out of View, Still in Motion: Dynamic Entity Re-entry in Video World Models",
+    "evaluated_at": "2026-12-24T10:13:07",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7786,9 +7840,9 @@
       "arxiv"
     ]
   },
-  "2612.35237v1": {
-    "title": "CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models",
-    "evaluated_at": "2026-12-23T09:57:11",
+  "2612.37697v1": {
+    "title": "VoxWM: A Self-Evolving Voxel World Model",
+    "evaluated_at": "2026-12-24T10:13:09",
     "score": 0,
     "scores": {
       "method_innovation": 0,
