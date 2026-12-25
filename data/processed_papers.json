@@ -7744,9 +7744,63 @@
     "pushed_at": "2026-12-24T10:13:35",
     "pushed_post": "2026-12-24_top3_推文.md"
   },
-  "2612.37969v1": {
-    "title": "Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan",
-    "evaluated_at": "2026-12-24T10:13:07",
+  "2612.40245v1": {
+    "title": "Accelerating the Loop-Constrained Articulated Body Algorithm with Local Constraint Embedding",
+    "evaluated_at": "2026-12-25T10:08:17",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-25T10:08:29",
+    "pushed_post": "2026-12-25_top3_推文.md"
+  },
+  "2612.40207v1": {
+    "title": "Prototype-Grounded World Model for Tooth Alignment with Joint-Embedding Predictive Architecture",
+    "evaluated_at": "2026-12-25T10:08:17",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-25T10:08:29",
+    "pushed_post": "2026-12-25_top3_推文.md"
+  },
+  "2612.40194v1": {
+    "title": "VoxWAM: 4D Semantic Occupancy Fields for World-Action Manipulation from Multi-View RGB",
+    "evaluated_at": "2026-12-25T10:08:17",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-25T10:08:29",
+    "pushed_post": "2026-12-25_top3_推文.md"
+  },
+  "2612.40159v1": {
+    "title": "UniTWM: Unified Target-Centric World Modeling for Embodied Visual Tracking",
+    "evaluated_at": "2026-12-25T10:08:17",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7760,9 +7814,9 @@
       "arxiv"
     ]
   },
-  "2612.37926v1": {
-    "title": "DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras",
-    "evaluated_at": "2026-12-24T10:13:07",
+  "2612.40151v1": {
+    "title": "MemAnchor: Memory-Anchored Denoising for Video World Models",
+    "evaluated_at": "2026-12-25T10:08:17",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7776,9 +7830,9 @@
       "arxiv"
     ]
   },
-  "2612.37900v1": {
-    "title": "Spectral Latent World Models for Cadence-Flexible Planning",
-    "evaluated_at": "2026-12-24T10:13:07",
+  "2612.39819v1": {
+    "title": "SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller",
+    "evaluated_at": "2026-12-25T10:08:17",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7792,9 +7846,9 @@
       "arxiv"
     ]
   },
-  "2612.37847v1": {
-    "title": "PAVE: Prompt-Aligned Video Exploration via Training-Free Inpainting-to-Video World Model",
-    "evaluated_at": "2026-12-24T10:13:07",
+  "2612.39768v1": {
+    "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+    "evaluated_at": "2026-12-25T10:08:17",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7808,9 +7862,9 @@
       "arxiv"
     ]
   },
-  "2612.37754v1": {
-    "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
-    "evaluated_at": "2026-12-24T10:13:07",
+  "2612.39765v1": {
+    "title": "SolarWM-Lite: Less Is More for Interactive World Models",
+    "evaluated_at": "2026-12-25T10:08:17",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7824,9 +7878,9 @@
       "arxiv"
     ]
   },
-  "2612.37707v1": {
-    "title": "Out of View, Still in Motion: Dynamic Entity Re-entry in Video World Models",
-    "evaluated_at": "2026-12-24T10:13:07",
+  "2612.39660v1": {
+    "title": "Interpretable Speaker Verification via a Structured Speaker World Model",
+    "evaluated_at": "2026-12-25T10:08:17",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7840,9 +7894,9 @@
       "arxiv"
     ]
   },
-  "2612.37697v1": {
-    "title": "VoxWM: A Self-Evolving Voxel World Model",
-    "evaluated_at": "2026-12-24T10:13:09",
+  "2612.39633v1": {
+    "title": "The Geometry of Action-Induced Change in World Models",
+    "evaluated_at": "2026-12-25T10:08:19",
     "score": 0,
     "scores": {
       "method_innovation": 0,
