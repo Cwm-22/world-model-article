@@ -7798,9 +7798,63 @@
     "pushed_at": "2026-12-25T10:08:29",
     "pushed_post": "2026-12-25_top3_推文.md"
   },
-  "2612.40159v1": {
-    "title": "UniTWM: Unified Target-Centric World Modeling for Embodied Visual Tracking",
-    "evaluated_at": "2026-12-25T10:08:17",
+  "2612.41456v1": {
+    "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+    "evaluated_at": "2026-12-26T10:01:01",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-26T10:01:16",
+    "pushed_post": "2026-12-26_top3_推文.md"
+  },
+  "2612.41455v1": {
+    "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+    "evaluated_at": "2026-12-26T10:01:01",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-26T10:01:16",
+    "pushed_post": "2026-12-26_top3_推文.md"
+  },
+  "2612.41448v1": {
+    "title": "Motion World Models for Robot Control",
+    "evaluated_at": "2026-12-26T10:01:01",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-26T10:01:16",
+    "pushed_post": "2026-12-26_top3_推文.md"
+  },
+  "2612.41447v1": {
+    "title": "Strongly Language-Centric Causal World Models",
+    "evaluated_at": "2026-12-26T10:01:01",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7814,9 +7868,9 @@
       "arxiv"
     ]
   },
-  "2612.40151v1": {
-    "title": "MemAnchor: Memory-Anchored Denoising for Video World Models",
-    "evaluated_at": "2026-12-25T10:08:17",
+  "2612.41421v1": {
+    "title": "Learning to Trade Efficiently with Financial World Models",
+    "evaluated_at": "2026-12-26T10:01:01",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7830,9 +7884,9 @@
       "arxiv"
     ]
   },
-  "2612.39819v1": {
-    "title": "SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller",
-    "evaluated_at": "2026-12-25T10:08:17",
+  "2612.41331v1": {
+    "title": "GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents",
+    "evaluated_at": "2026-12-26T10:01:01",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7846,9 +7900,9 @@
       "arxiv"
     ]
   },
-  "2612.39768v1": {
-    "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
-    "evaluated_at": "2026-12-25T10:08:17",
+  "2612.41259v1": {
+    "title": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model",
+    "evaluated_at": "2026-12-26T10:01:01",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7862,9 +7916,9 @@
       "arxiv"
     ]
   },
-  "2612.39765v1": {
-    "title": "SolarWM-Lite: Less Is More for Interactive World Models",
-    "evaluated_at": "2026-12-25T10:08:17",
+  "2612.41156v1": {
+    "title": "Spatial World Model: Spatially Structured Latent Dynamics and Planning",
+    "evaluated_at": "2026-12-26T10:01:01",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7878,9 +7932,9 @@
       "arxiv"
     ]
   },
-  "2612.39660v1": {
-    "title": "Interpretable Speaker Verification via a Structured Speaker World Model",
-    "evaluated_at": "2026-12-25T10:08:17",
+  "2612.41084v1": {
+    "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+    "evaluated_at": "2026-12-26T10:01:01",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7894,9 +7948,9 @@
       "arxiv"
     ]
   },
-  "2612.39633v1": {
-    "title": "The Geometry of Action-Induced Change in World Models",
-    "evaluated_at": "2026-12-25T10:08:19",
+  "2612.41074v1": {
+    "title": "ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents",
+    "evaluated_at": "2026-12-26T10:01:04",
     "score": 0,
     "scores": {
       "method_innovation": 0,
