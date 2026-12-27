@@ -7854,7 +7854,7 @@
   },
   "2612.41447v1": {
     "title": "Strongly Language-Centric Causal World Models",
-    "evaluated_at": "2026-12-26T10:01:01",
+    "evaluated_at": "2026-12-27T09:10:23",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7866,11 +7866,13 @@
     "comment": "（评估失败，已跳过）",
     "sources": [
       "arxiv"
-    ]
+    ],
+    "pushed_at": "2026-12-27T09:10:27",
+    "pushed_post": "2026-12-27_top3_推文.md"
   },
   "2612.41421v1": {
     "title": "Learning to Trade Efficiently with Financial World Models",
-    "evaluated_at": "2026-12-26T10:01:01",
+    "evaluated_at": "2026-12-27T09:10:23",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7882,11 +7884,13 @@
     "comment": "（评估失败，已跳过）",
     "sources": [
       "arxiv"
-    ]
+    ],
+    "pushed_at": "2026-12-27T09:10:27",
+    "pushed_post": "2026-12-27_top3_推文.md"
   },
   "2612.41331v1": {
     "title": "GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents",
-    "evaluated_at": "2026-12-26T10:01:01",
+    "evaluated_at": "2026-12-27T09:10:23",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7898,11 +7902,13 @@
     "comment": "（评估失败，已跳过）",
     "sources": [
       "arxiv"
-    ]
+    ],
+    "pushed_at": "2026-12-27T09:10:27",
+    "pushed_post": "2026-12-27_top3_推文.md"
   },
   "2612.41259v1": {
     "title": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model",
-    "evaluated_at": "2026-12-26T10:01:01",
+    "evaluated_at": "2026-12-27T09:10:23",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7918,7 +7924,7 @@
   },
   "2612.41156v1": {
     "title": "Spatial World Model: Spatially Structured Latent Dynamics and Planning",
-    "evaluated_at": "2026-12-26T10:01:01",
+    "evaluated_at": "2026-12-27T09:10:23",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7934,7 +7940,7 @@
   },
   "2612.41084v1": {
     "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
-    "evaluated_at": "2026-12-26T10:01:01",
+    "evaluated_at": "2026-12-27T09:10:23",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7950,7 +7956,55 @@
   },
   "2612.41074v1": {
     "title": "ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents",
-    "evaluated_at": "2026-12-26T10:01:04",
+    "evaluated_at": "2026-12-27T09:10:23",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
+  },
+  "2612.41052v1": {
+    "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+    "evaluated_at": "2026-12-27T09:10:23",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
+  },
+  "2612.40948v1": {
+    "title": "SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation",
+    "evaluated_at": "2026-12-27T09:10:23",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ]
+  },
+  "2612.40879v1": {
+    "title": "Applications of world models in autonomous driving",
+    "evaluated_at": "2026-12-27T09:10:26",
     "score": 0,
     "scores": {
       "method_innovation": 0,
