@@ -7960,9 +7960,63 @@
     "pushed_at": "2026-12-28T09:56:15",
     "pushed_post": "2026-12-28_top3_推文.md"
   },
-  "2612.41074v1": {
-    "title": "ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents",
-    "evaluated_at": "2026-12-28T09:56:11",
+  "2612.42950v1": {
+    "title": "Patterns Persist, Expressions Change: Long-Horizon Time-Series Forecasting via Temporal Pattern Deformation",
+    "evaluated_at": "2026-12-29T12:07:26",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-29T12:07:43",
+    "pushed_post": "2026-12-29_top3_推文.md"
+  },
+  "2612.42852v1": {
+    "title": "When Thought Takes Hold: Persistent Reasoning Memory for Long-Horizon LLM Agents",
+    "evaluated_at": "2026-12-29T12:07:26",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-29T12:07:43",
+    "pushed_post": "2026-12-29_top3_推文.md"
+  },
+  "2612.42818v1": {
+    "title": "PhyStory Technical Report: Persistent Chronological Memory and Real-Time Egocentric World Modeling",
+    "evaluated_at": "2026-12-29T12:07:26",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-29T12:07:43",
+    "pushed_post": "2026-12-29_top3_推文.md"
+  },
+  "2612.42774v1": {
+    "title": "POINSOT: A Five-Point View of Simulation-Only Training for Humanoid Loco-Manipulation",
+    "evaluated_at": "2026-12-29T12:07:26",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7976,9 +8030,9 @@
       "arxiv"
     ]
   },
-  "2612.41052v1": {
-    "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
-    "evaluated_at": "2026-12-28T09:56:11",
+  "2612.42714v1": {
+    "title": "When Can Local Planning Replace Search in World Models?",
+    "evaluated_at": "2026-12-29T12:07:26",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -7992,9 +8046,9 @@
       "arxiv"
     ]
   },
-  "2612.40948v1": {
-    "title": "SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation",
-    "evaluated_at": "2026-12-28T09:56:11",
+  "2612.42651v1": {
+    "title": "World Models Beyond Native Encoders: Guiding Perception and Task Readouts with Frozen Dynamics",
+    "evaluated_at": "2026-12-29T12:07:26",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -8008,9 +8062,9 @@
       "arxiv"
     ]
   },
-  "2612.40879v1": {
-    "title": "Applications of world models in autonomous driving",
-    "evaluated_at": "2026-12-28T09:56:11",
+  "2612.42557v1": {
+    "title": "Tunnel Room: Probing What JEPA World Models Preserve",
+    "evaluated_at": "2026-12-29T12:07:26",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -8024,9 +8078,9 @@
       "arxiv"
     ]
   },
-  "2612.40834v1": {
-    "title": "WorldPACE: Physically Aligned Post-Training for Reliable World Modeling",
-    "evaluated_at": "2026-12-28T09:56:11",
+  "2612.42507v1": {
+    "title": "Rank-JEPA: Relative Action Scoring with Latent Prediction Differences",
+    "evaluated_at": "2026-12-29T12:07:26",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -8040,9 +8094,9 @@
       "arxiv"
     ]
   },
-  "2612.40796v1": {
-    "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
-    "evaluated_at": "2026-12-28T09:56:11",
+  "2612.42367v1": {
+    "title": "A Lyapunov-Based World Model Approach for Tracking-Aware Sensing-Assisted Vehicular Communication Under Random Traffic",
+    "evaluated_at": "2026-12-29T12:07:26",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -8056,9 +8110,9 @@
       "arxiv"
     ]
   },
-  "2612.40763v1": {
-    "title": "A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution",
-    "evaluated_at": "2026-12-28T09:56:12",
+  "2612.42044v1": {
+    "title": "DSSF: Robust Latent State Construction for JEPA-Based Visual Planning",
+    "evaluated_at": "2026-12-29T12:07:28",
     "score": 0,
     "scores": {
       "method_innovation": 0,
