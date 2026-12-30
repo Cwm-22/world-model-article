@@ -8014,9 +8014,63 @@
     "pushed_at": "2026-12-29T12:07:43",
     "pushed_post": "2026-12-29_top3_推文.md"
   },
-  "2612.42774v1": {
-    "title": "POINSOT: A Five-Point View of Simulation-Only Training for Humanoid Loco-Manipulation",
-    "evaluated_at": "2026-12-29T12:07:26",
+  "2612.45800v1": {
+    "title": "World Models as Version Spaces: Safe Tool Use under Hidden Rules",
+    "evaluated_at": "2026-12-30T10:24:06",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-30T10:24:23",
+    "pushed_post": "2026-12-30_top3_推文.md"
+  },
+  "2612.45727v1": {
+    "title": "JEPA's Last Exam: Benchmarking Decision-Relevant Distinctions in World Models",
+    "evaluated_at": "2026-12-30T10:24:06",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-30T10:24:23",
+    "pushed_post": "2026-12-30_top3_推文.md"
+  },
+  "2612.45693v1": {
+    "title": "From Goal Competence to Predictive World Models in POMDPs",
+    "evaluated_at": "2026-12-30T10:24:06",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-30T10:24:23",
+    "pushed_post": "2026-12-30_top3_推文.md"
+  },
+  "2612.45543v1": {
+    "title": "FlashMimic: Fast and Precise General Humanoid Motion Tracking with Model-Free RL",
+    "evaluated_at": "2026-12-30T10:24:06",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -8030,9 +8084,9 @@
       "arxiv"
     ]
   },
-  "2612.42714v1": {
-    "title": "When Can Local Planning Replace Search in World Models?",
-    "evaluated_at": "2026-12-29T12:07:26",
+  "2612.45474v1": {
+    "title": "Towards Open-World Video World Models: A Benchmark for Scene and Object Consistency and Training-Free 3D Guidance",
+    "evaluated_at": "2026-12-30T10:24:06",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -8046,9 +8100,9 @@
       "arxiv"
     ]
   },
-  "2612.42651v1": {
-    "title": "World Models Beyond Native Encoders: Guiding Perception and Task Readouts with Frozen Dynamics",
-    "evaluated_at": "2026-12-29T12:07:26",
+  "2612.45408v1": {
+    "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+    "evaluated_at": "2026-12-30T10:24:06",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -8062,9 +8116,9 @@
       "arxiv"
     ]
   },
-  "2612.42557v1": {
-    "title": "Tunnel Room: Probing What JEPA World Models Preserve",
-    "evaluated_at": "2026-12-29T12:07:26",
+  "2612.45358v1": {
+    "title": "MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes",
+    "evaluated_at": "2026-12-30T10:24:06",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -8078,9 +8132,9 @@
       "arxiv"
     ]
   },
-  "2612.42507v1": {
-    "title": "Rank-JEPA: Relative Action Scoring with Latent Prediction Differences",
-    "evaluated_at": "2026-12-29T12:07:26",
+  "2612.45318v1": {
+    "title": "ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation",
+    "evaluated_at": "2026-12-30T10:24:06",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -8094,9 +8148,9 @@
       "arxiv"
     ]
   },
-  "2612.42367v1": {
-    "title": "A Lyapunov-Based World Model Approach for Tracking-Aware Sensing-Assisted Vehicular Communication Under Random Traffic",
-    "evaluated_at": "2026-12-29T12:07:26",
+  "2612.45303v1": {
+    "title": "Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models",
+    "evaluated_at": "2026-12-30T10:24:06",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -8110,9 +8164,9 @@
       "arxiv"
     ]
   },
-  "2612.42044v1": {
-    "title": "DSSF: Robust Latent State Construction for JEPA-Based Visual Planning",
-    "evaluated_at": "2026-12-29T12:07:28",
+  "2612.45266v1": {
+    "title": "LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming",
+    "evaluated_at": "2026-12-30T10:24:08",
     "score": 0,
     "scores": {
       "method_innovation": 0,
