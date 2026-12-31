@@ -8068,9 +8068,63 @@
     "pushed_at": "2026-12-30T10:24:23",
     "pushed_post": "2026-12-30_top3_推文.md"
   },
-  "2612.45543v1": {
-    "title": "FlashMimic: Fast and Precise General Humanoid Motion Tracking with Model-Free RL",
-    "evaluated_at": "2026-12-30T10:24:06",
+  "2612.47654v1": {
+    "title": "Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation",
+    "evaluated_at": "2026-12-31T10:07:54",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-31T10:08:01",
+    "pushed_post": "2026-12-31_top3_推文.md"
+  },
+  "2612.47620v1": {
+    "title": "Learning the dynamics of clinical trajectories during hospitalization",
+    "evaluated_at": "2026-12-31T10:07:54",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-31T10:08:01",
+    "pushed_post": "2026-12-31_top3_推文.md"
+  },
+  "2612.47561v1": {
+    "title": "SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models",
+    "evaluated_at": "2026-12-31T10:07:54",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2026-12-31T10:08:01",
+    "pushed_post": "2026-12-31_top3_推文.md"
+  },
+  "2612.47436v1": {
+    "title": "Do Successful World Model Rollouts Survive Action Replay? A Paired Analysis of Vision-Language-Action Policies in LIBERO",
+    "evaluated_at": "2026-12-31T10:07:54",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -8084,9 +8138,9 @@
       "arxiv"
     ]
   },
-  "2612.45474v1": {
-    "title": "Towards Open-World Video World Models: A Benchmark for Scene and Object Consistency and Training-Free 3D Guidance",
-    "evaluated_at": "2026-12-30T10:24:06",
+  "2612.47408v1": {
+    "title": "Outcome Testing and Grounding for Action-Conditioned Video World Models",
+    "evaluated_at": "2026-12-31T10:07:54",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -8100,9 +8154,9 @@
       "arxiv"
     ]
   },
-  "2612.45408v1": {
-    "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-    "evaluated_at": "2026-12-30T10:24:06",
+  "2612.47265v1": {
+    "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+    "evaluated_at": "2026-12-31T10:07:54",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -8116,9 +8170,9 @@
       "arxiv"
     ]
   },
-  "2612.45358v1": {
-    "title": "MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes",
-    "evaluated_at": "2026-12-30T10:24:06",
+  "2612.47186v1": {
+    "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
+    "evaluated_at": "2026-12-31T10:07:54",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -8132,9 +8186,9 @@
       "arxiv"
     ]
   },
-  "2612.45318v1": {
-    "title": "ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation",
-    "evaluated_at": "2026-12-30T10:24:06",
+  "2612.47147v1": {
+    "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+    "evaluated_at": "2026-12-31T10:07:54",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -8148,9 +8202,9 @@
       "arxiv"
     ]
   },
-  "2612.45303v1": {
-    "title": "Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models",
-    "evaluated_at": "2026-12-30T10:24:06",
+  "2612.47118v1": {
+    "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+    "evaluated_at": "2026-12-31T10:07:54",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -8164,9 +8218,9 @@
       "arxiv"
     ]
   },
-  "2612.45266v1": {
-    "title": "LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming",
-    "evaluated_at": "2026-12-30T10:24:08",
+  "2612.47093v1": {
+    "title": "MixWorld: Sim-and-Real Co-Training for Robotic World Models",
+    "evaluated_at": "2026-12-31T10:07:56",
     "score": 0,
     "scores": {
       "method_innovation": 0,
