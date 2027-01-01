@@ -8122,9 +8122,63 @@
     "pushed_at": "2026-12-31T10:08:01",
     "pushed_post": "2026-12-31_top3_推文.md"
   },
-  "2612.47436v1": {
-    "title": "Do Successful World Model Rollouts Survive Action Replay? A Paired Analysis of Vision-Language-Action Policies in LIBERO",
-    "evaluated_at": "2026-12-31T10:07:54",
+  "2612.49636v1": {
+    "title": "FR-Score: The Context-Dependent Decision Value of Prediction-Error Interactions in Visual World-Model Planning",
+    "evaluated_at": "2027-01-01T10:23:48",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2027-01-01T10:23:50",
+    "pushed_post": "2027-01-01_top3_推文.md"
+  },
+  "2612.49604v1": {
+    "title": "Information-Constrained Memory Evolution for Self-Improving Language Agents",
+    "evaluated_at": "2027-01-01T10:23:48",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2027-01-01T10:23:50",
+    "pushed_post": "2027-01-01_top3_推文.md"
+  },
+  "2612.49355v1": {
+    "title": "Spiking Encoder-Only Active Inference: Dynamic Control through Neuromorphic Joint-Embedding Learning",
+    "evaluated_at": "2027-01-01T10:23:48",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2027-01-01T10:23:50",
+    "pushed_post": "2027-01-01_top3_推文.md"
+  },
+  "2612.49319v1": {
+    "title": "ASTER: Interaction Pretraining for Video World Simulator",
+    "evaluated_at": "2027-01-01T10:23:48",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -8138,9 +8192,9 @@
       "arxiv"
     ]
   },
-  "2612.47408v1": {
-    "title": "Outcome Testing and Grounding for Action-Conditioned Video World Models",
-    "evaluated_at": "2026-12-31T10:07:54",
+  "2612.49308v1": {
+    "title": "OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control",
+    "evaluated_at": "2027-01-01T10:23:48",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -8154,9 +8208,9 @@
       "arxiv"
     ]
   },
-  "2612.47265v1": {
-    "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
-    "evaluated_at": "2026-12-31T10:07:54",
+  "2612.49296v1": {
+    "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+    "evaluated_at": "2027-01-01T10:23:48",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -8170,9 +8224,9 @@
       "arxiv"
     ]
   },
-  "2612.47186v1": {
-    "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
-    "evaluated_at": "2026-12-31T10:07:54",
+  "2612.49238v1": {
+    "title": "Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA",
+    "evaluated_at": "2027-01-01T10:23:48",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -8186,9 +8240,9 @@
       "arxiv"
     ]
   },
-  "2612.47147v1": {
-    "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
-    "evaluated_at": "2026-12-31T10:07:54",
+  "2612.49114v1": {
+    "title": "QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning",
+    "evaluated_at": "2027-01-01T10:23:48",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -8202,9 +8256,9 @@
       "arxiv"
     ]
   },
-  "2612.47118v1": {
-    "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
-    "evaluated_at": "2026-12-31T10:07:54",
+  "2612.48815v1": {
+    "title": "Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation",
+    "evaluated_at": "2027-01-01T10:23:48",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -8218,9 +8272,9 @@
       "arxiv"
     ]
   },
-  "2612.47093v1": {
-    "title": "MixWorld: Sim-and-Real Co-Training for Robotic World Models",
-    "evaluated_at": "2026-12-31T10:07:56",
+  "2612.48805v1": {
+    "title": "Towards Consistent Joint Visual-Trajectory Prediction for Surgical World Modeling",
+    "evaluated_at": "2027-01-01T10:23:50",
     "score": 0,
     "scores": {
       "method_innovation": 0,
