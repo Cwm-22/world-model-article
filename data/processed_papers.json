@@ -8176,9 +8176,63 @@
     "pushed_at": "2027-01-01T10:23:50",
     "pushed_post": "2027-01-01_top3_推文.md"
   },
-  "2612.49319v1": {
-    "title": "ASTER: Interaction Pretraining for Video World Simulator",
-    "evaluated_at": "2027-01-01T10:23:48",
+  "2612.51197v1": {
+    "title": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
+    "evaluated_at": "2027-01-02T10:24:57",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2027-01-02T10:24:59",
+    "pushed_post": "2027-01-02_top3_推文.md"
+  },
+  "2612.51122v1": {
+    "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+    "evaluated_at": "2027-01-02T10:24:57",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2027-01-02T10:24:59",
+    "pushed_post": "2027-01-02_top3_推文.md"
+  },
+  "2612.51114v1": {
+    "title": "Modeling Longitudinal Patient States with an EHR World Model",
+    "evaluated_at": "2027-01-02T10:24:57",
+    "score": 0,
+    "scores": {
+      "method_innovation": 0,
+      "author_authority": 0,
+      "topic_relevance": 0,
+      "experiment_feasibility": 0,
+      "resource_completeness": 0
+    },
+    "comment": "（评估失败，已跳过）",
+    "sources": [
+      "arxiv"
+    ],
+    "pushed_at": "2027-01-02T10:24:59",
+    "pushed_post": "2027-01-02_top3_推文.md"
+  },
+  "2612.51061v1": {
+    "title": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+    "evaluated_at": "2027-01-02T10:24:57",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -8192,9 +8246,9 @@
       "arxiv"
     ]
   },
-  "2612.49308v1": {
-    "title": "OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control",
-    "evaluated_at": "2027-01-01T10:23:48",
+  "2612.51004v1": {
+    "title": "When Does Prediction Help Planning? A Survey of World Models for Language Agents",
+    "evaluated_at": "2027-01-02T10:24:57",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -8208,9 +8262,9 @@
       "arxiv"
     ]
   },
-  "2612.49296v1": {
-    "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
-    "evaluated_at": "2027-01-01T10:23:48",
+  "2612.50937v1": {
+    "title": "Reversed Action Effects in Driving World Models",
+    "evaluated_at": "2027-01-02T10:24:57",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -8224,9 +8278,9 @@
       "arxiv"
     ]
   },
-  "2612.49238v1": {
-    "title": "Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA",
-    "evaluated_at": "2027-01-01T10:23:48",
+  "2612.50734v1": {
+    "title": "PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies",
+    "evaluated_at": "2027-01-02T10:24:57",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -8240,9 +8294,9 @@
       "arxiv"
     ]
   },
-  "2612.49114v1": {
-    "title": "QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning",
-    "evaluated_at": "2027-01-01T10:23:48",
+  "2612.50474v1": {
+    "title": "L$^2$WAM: Looped Latent World Action Models with Warm-Start Replanning for Manipulation",
+    "evaluated_at": "2027-01-02T10:24:57",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -8256,9 +8310,9 @@
       "arxiv"
     ]
   },
-  "2612.48815v1": {
-    "title": "Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation",
-    "evaluated_at": "2027-01-01T10:23:48",
+  "2612.50332v1": {
+    "title": "Ontology World Models",
+    "evaluated_at": "2027-01-02T10:24:57",
     "score": 0,
     "scores": {
       "method_innovation": 0,
@@ -8272,9 +8326,9 @@
       "arxiv"
     ]
   },
-  "2612.48805v1": {
-    "title": "Towards Consistent Joint Visual-Trajectory Prediction for Surgical World Modeling",
-    "evaluated_at": "2027-01-01T10:23:50",
+  "2612.50227v1": {
+    "title": "JEPA-Loc: Learning to Track with Fewer Wireless Resources via World Models",
+    "evaluated_at": "2027-01-02T10:24:59",
     "score": 0,
     "scores": {
       "method_innovation": 0,
